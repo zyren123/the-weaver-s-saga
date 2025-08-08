@@ -1,0 +1,6 @@
+{
+  "name": "The Weaver's Saga",
+  "description": "A dynamic text adventure game where the story and visuals are generated in real-time by AI. Every playthrough is unique.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
